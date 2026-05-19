@@ -72,7 +72,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 
 ### 🔍 TruthLens
 > *Can a model learn to smell a lie?*
