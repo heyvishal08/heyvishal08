@@ -101,9 +101,7 @@ RAG-powered research assistant using **LLaMA 3.1 8B** via Groq + **ChromaDB** fo
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-
-
+  
 ---
 
 <div align="center">
