@@ -102,33 +102,6 @@ RAG-powered research assistant using **LLaMA 3.1 8B** via Groq + **ChromaDB** fo
 <tr>
 <td width="50%" valign="top">
 
-### 📈 Stock Sentiment Predictor
-> *Where NLP meets the market.*
-
-Combining **real-time news sentiment** with price data to predict stock movement — fusing FinBERT signals with LSTM forecasting into one pipeline.
-
-`Python` `FinBERT` `LSTM` `Yahoo Finance` `Plotly`
-
-![WIP](https://img.shields.io/badge/Status-In%20Progress%20🔧-f59e0b?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-### 🍔 Burgerwaa PWA
-> *A full restaurant OS, built for ₹0 infra cost.*
-
-Complete Progressive Web App — **200+ menu items**, Firebase backend, WhatsApp ordering, real-time admin panel with analytics and menu CRUD.
-
-`JavaScript` `Firebase` `PWA` `Vercel`
-
-[![Live](https://img.shields.io/badge/🌐%20Live%20Site-Vercel-000000?style=flat-square&logo=vercel)](https://burgerwaa.vercel.app)
-
-</td>
-</tr>
-</table>
-
-<br/>
-
 ---
 
 <div align="center">
