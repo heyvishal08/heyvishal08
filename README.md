@@ -174,25 +174,6 @@ RAG-powered research assistant using **LLaMA 3.1 8B** via Groq + **ChromaDB** fo
 
 ---
 
-<div align="center">
-
-## ◈ &nbsp; GitHub Pulse
-
-<br/>
-
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=heyvishal08&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d0d1a&title_color=a78bfa&icon_color=a78bfa&text_color=e2e8f0"/>
-&nbsp;
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=heyvishal08&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d0d1a&title_color=a78bfa&text_color=e2e8f0"/>
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=heyvishal08&theme=midnight-purple&hide_border=true&background=0d0d1a&ring=a78bfa&fire=f59e0b&currStreakLabel=a78bfa" />
-
-</div>
-
-<br/>
-
----
 
 <div align="center">
 
